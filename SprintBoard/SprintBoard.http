@@ -1,0 +1,6 @@
+@SprintBoard_HostAddress = http://localhost:5120
+
+GET {{SprintBoard_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
